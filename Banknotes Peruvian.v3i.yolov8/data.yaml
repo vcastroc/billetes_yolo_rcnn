@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['10-soles', '100-soles', '20-soles', '50-soles']
+
+roboflow:
+  workspace: projectsuni
+  project: banknotes-peruvian
+  version: 3
+  license: MIT
+  url: https://universe.roboflow.com/projectsuni/banknotes-peruvian/dataset/3
